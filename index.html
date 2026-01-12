@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Karina Madrigal — Portfolio</title>
+  <style>
+    :root{--accent:#276ef1;--muted:#6b7280}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial;color:#111;background:#fff}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid #eee}
+    .brand{font-weight:700;font-size:1.125rem}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .download-btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin-top:12px}
+    .download-btn:hover{opacity:0.9}
+    .hero{background:linear-gradient(90deg, #f8fbff, #ffffff);padding:64px 24px}
+    .container{max-width:960px;margin:0 auto}
+    .hero h1{margin:0;font-size:2rem}
+    .hero p{color:var(--muted);margin-top:8px}
+    section{padding:40px 24px}
+    h2{margin:0 0 12px 0;font-size:1.25rem}
+    p.lead{color:var(--muted);line-height:1.6}
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .skill{background:#f3f4f6;padding:8px 12px;border-radius:999px;font-weight:600;color:#111}
+    .contact-list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+    .contact-item{color:var(--muted)}
+    footer{padding:24px;text-align:center;color:var(--muted);border-top:1px solid #f0f0f0}
+    @media (min-width:700px){.hero h1{font-size:2.75rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Karina Madrigal</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Welcome — I build data-driven solutions.</h1>
+        <p class="lead">Hi! I'm a data scientist focused on turning data into actionable insights. Explore my work and skills below.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="lead">I am a data-focused professional with experience in data analysis, machine learning, and storytelling through visualization. I enjoy solving real-world problems using statistical methods and scalable tooling.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="skill">Python</div>
+          <div class="skill">R</div>
+          <div class="skill">SQL</div>
+          <div class="skill">Pandas</div>
+          <div class="skill">NumPy</div>
+          <div class="skill">scikit-learn</div>
+          <div class="skill">TensorFlow</div>
+          <div class="skill">PyTorch</div>
+          <div class="skill">Data Visualization</div>
+          <div class="skill">Statistics</div>
+          <div class="skill">Machine Learning</div>
+          <div class="skill">Deep Learning</div>
+          <div class="skill">NLP</div>
+          <div class="skill">Model Deployment</div>
+          <div class="skill">Docker</div>
+          <div class="skill">Git</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume">
+      <div class="container">
+        <h2>Resume</h2>
+        <p class="lead">Download my resume to learn more about my professional experience, education, and qualifications.</p>
+        <a href="Karina_Madrigal_Resume.pdf" class="download-btn" download>Download Resume (PDF)</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-list">
+          <div class="contact-item">Email: <a href="mailto:kmadrigal@me.com">kmadrigal@me.com</a></div>
+          <div class="contact-item">Phone: <a href="tel:+18505430543">850-543-0543</a></div>
+          <div class="contact-item">LinkedIn: <a href="https://www.linkedin.com/in/karina-madrigal-b6a84a118" target="_blank" rel="noopener">linkedin.com/in/karina-madrigal-b6a84a118</a></div>
+          <div class="contact-item">GitHub: <a href="https://github.com/kmadrigal-star" target="_blank" rel="noopener">github.com/kmadrigal-star</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Karina Madrigal</div>
+  </footer>
+</body>
+</html>
